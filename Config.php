@@ -5,9 +5,9 @@ class Config {
     public static function getConnexion() {
         if (!isset(self::$pdo)) {
             $servername = "localhost";
-            $username = "root";        // default XAMPP username
-            $password = "";            // default XAMPP password
-            $dbname = "gamebuddy+";     // the database you just created
+            $username = "root";       
+            $password = "";            
+            $dbname = "gamebuddy+";    
 
             try {
                 self::$pdo = new PDO(
