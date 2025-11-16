@@ -13,6 +13,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_GET['action'] ?? '') === 'add') 
         if (!is_dir($dir)) mkdir($dir, 0777, true);
         move_uploaded_file($tmp, $dir . $name);
         $screenshotPath = "uploads/" . $name;
+      } else {
+        echo "Upload error! Code: " . $_FILES['screenshot']['error'];
     }
 
     $reportModel->addReport(
